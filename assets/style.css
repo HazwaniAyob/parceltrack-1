@@ -1,0 +1,22 @@
+:root{--navy:#14213d;--orange:#fca311;--text:#1f2937;--danger:#b42318;--ok:#166534}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:linear-gradient(135deg,#14213d 0%,#274472 100%);min-height:100vh;color:var(--text);display:flex;align-items:center;justify-content:center;padding:20px}
+.card{background:#fff;width:100%;max-width:420px;padding:32px;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.brand{text-align:center;margin-bottom:20px}
+.brand h1{margin:0;font-size:1.7rem;color:var(--navy)}
+.brand span{color:var(--orange)}
+.brand p{margin:4px 0 0;color:#6b7280;font-size:.9rem}
+label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px}
+input{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:1rem}
+input:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(252,163,17,.25)}
+button,.btn{display:block;width:100%;margin-top:20px;padding:12px;background:var(--orange);color:var(--navy);border:0;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer;text-align:center;text-decoration:none}
+button:hover,.btn:hover{filter:brightness(.93)}
+.btn-outline{background:transparent;border:2px solid var(--navy);color:var(--navy)}
+.alert{padding:10px 12px;border-radius:8px;font-size:.9rem;margin-bottom:10px}
+.alert-error{background:#fee4e2;color:var(--danger)}
+.alert-ok{background:#dcfce7;color:var(--ok)}
+.links{text-align:center;margin-top:16px;font-size:.9rem}
+.links a{color:var(--navy);font-weight:600}
+.badge{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--navy);color:#fff;font-size:.8rem;text-transform:capitalize}
+.welcome{text-align:center}
+.welcome .btn{margin-top:14px}

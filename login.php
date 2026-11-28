@@ -45,13 +45,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 ?>
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>Login</title></head><body>
-<h1>ParcelTrack Login</h1>
-<?php if (!empty($_GET['registered'])): ?><p style="color:green">Registered. Please log in.</p><?php endif; ?>
-<?php if ($error): ?><p style="color:red"><?= e($error) ?></p><?php endif; ?>
-<form method="post">
-  <input type="hidden" name="csrf" value="<?= e(csrf_token()) ?>">
-  <p><label>Email <input name="email" type="email" maxlength="150"></label></p>
-  <p><label>Password <input name="password" type="password"></label></p>
-  <button>Login</button> <a href="register.php">Register as seller</a>
-</form></body></html>
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | ParcelTrack</title><link rel="stylesheet" href="assets/style.css"></head>
+<body><div class="card">
+  <div class="brand"><h1>Parcel<span>Track</span></h1><p>Secure parcel tracking by KirimCepat</p></div>
+  <?php if (!empty($_GET['registered'])): ?><div class="alert alert-ok">Registered. Please log in.</div><?php endif; ?>
+  <?php if ($error): ?><div class="alert alert-error"><?= e($error) ?></div><?php endif; ?>
+  <form method="post">
+    <input type="hidden" name="csrf" value="<?= e(csrf_token()) ?>">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" maxlength="150">
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password">
+    <button>Login</button>
+  </form>
+  <div class="links">New seller? <a href="register.php">Create an account</a></div>
+</div></body></html>
