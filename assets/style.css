@@ -20,3 +20,13 @@ button:hover,.btn:hover{filter:brightness(.93)}
 .badge{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--navy);color:#fff;font-size:.8rem;text-transform:capitalize}
 .welcome{text-align:center}
 .welcome .btn{margin-top:14px}
+
+select{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:1rem;background:#fff}
+
+.card-wide{max-width:900px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e5e7eb}
+th{background:#f3f4f6;color:var(--navy)}
+
+.hint{font-size:.8rem;color:#6b7280;margin:6px 0 0}
